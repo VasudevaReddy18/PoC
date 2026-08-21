@@ -1,0 +1,8 @@
+streamlit
+requests
+python-dotenv
+reportlab
+pydantic
+openpyxl
+python-docx
+pywin32; sys_platform == "win32"
